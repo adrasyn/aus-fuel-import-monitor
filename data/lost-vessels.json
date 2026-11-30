@@ -4288,6 +4288,38 @@
       "last_position_update": "2026-11-14T01:15:28.135437+00:00",
       "cleared_at": "2026-11-28T03:01:27.103625+00:00",
       "reason": "stale_prune_14d"
+    },
+    {
+      "imo": "9665803",
+      "name": "MORNING SWAN",
+      "ship_type": "product",
+      "vessel_class": "LR2/Panamax",
+      "cargo_litres": 22773333,
+      "cargo_tonnes": 18667,
+      "is_ballast": false,
+      "last_lat": -38.67208,
+      "last_lon": 145.069,
+      "last_destination": "AUHAS",
+      "last_destination_parsed": null,
+      "last_position_update": "2026-11-15T15:32:59.201923+00:00",
+      "cleared_at": "2026-11-30T21:04:40.020645+00:00",
+      "reason": "stale_prune_14d"
+    },
+    {
+      "imo": "9374272",
+      "name": "ARVIN",
+      "ship_type": "product",
+      "vessel_class": "MR",
+      "cargo_litres": 20270769,
+      "cargo_tonnes": 16615,
+      "is_ballast": false,
+      "last_lat": -32.68621,
+      "last_lon": 152.529,
+      "last_destination": "YEOSU",
+      "last_destination_parsed": null,
+      "last_position_update": "2026-11-16T00:20:23.620033+00:00",
+      "cleared_at": "2026-11-30T21:04:40.020645+00:00",
+      "reason": "stale_prune_14d"
     }
   ]
 }
