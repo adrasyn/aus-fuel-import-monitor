@@ -8,6 +8,7 @@ import type { DailyEstimates } from "@/lib/types";
 
 interface DailyEnRouteChartProps {
   dailyEstimates: DailyEstimates;
+  throughDate: string;
 }
 
 interface ChartRow {
@@ -38,7 +39,7 @@ function sydneyDateKey(d: Date): string {
 // readings hadn't reached their baseline).
 const CHART_START_DATE = "2026-04-20";
 
-function buildChartData(daily: DailyEstimates): ChartRow[] {
+function buildChartData(daily: DailyEstimates, throughDate: string): ChartRow[] {
   // Re-bucket entries by Sydney local date derived from captured_at,
   // so a run at 07:14 AEST falls into today rather than yesterday-UTC.
   const localByDate: Record<string, { crude: number; product: number }> = {};
@@ -54,8 +55,7 @@ function buildChartData(daily: DailyEstimates): ChartRow[] {
 
   const [sy, sm, sd] = CHART_START_DATE.split("-").map(Number);
   const startMs = Date.UTC(sy, sm - 1, sd);
-  const todayKey = sydneyDateKey(new Date());
-  const [ty, tm, td] = todayKey.split("-").map(Number);
+  const [ty, tm, td] = throughDate.split("-").map(Number);
   const endMs = Date.UTC(ty, tm - 1, td);
   const dayCount = Math.round((endMs - startMs) / 86_400_000) + 1;
 
@@ -122,8 +122,8 @@ function CustomTooltip({ active, payload, label }: CustomTooltipProps) {
   );
 }
 
-export default function DailyEnRouteChart({ dailyEstimates }: DailyEnRouteChartProps) {
-  const chartData = buildChartData(dailyEstimates);
+export default function DailyEnRouteChart({ dailyEstimates, throughDate }: DailyEnRouteChartProps) {
+  const chartData = buildChartData(dailyEstimates, throughDate);
 
   return (
     <ResponsiveContainer width="100%" height={300}>

@@ -8,6 +8,7 @@ import {
 import type { ImportRecord, MonthlyEstimates } from "@/lib/types";
 
 interface HistoricalChartProps {
+  throughMonth: string;
   imports: ImportRecord[];
   monthlyEstimates: MonthlyEstimates;
   // First month from which the AIS pipeline had full coverage. Past months
@@ -189,7 +190,7 @@ function ExperimentalLabels({ chartData }: { chartData: ChartRow[] }) {
   );
 }
 
-export default function HistoricalChart({ imports, monthlyEstimates, aisCompleteFromMonth }: HistoricalChartProps) {
+export default function HistoricalChart({ imports, monthlyEstimates, aisCompleteFromMonth, throughMonth }: HistoricalChartProps) {
   const chartData: ChartRow[] = [];
 
   // Government data (last 24 months)
@@ -215,8 +216,7 @@ export default function HistoricalChart({ imports, monthlyEstimates, aisComplete
     });
   }
 
-  const now = new Date();
-  const currentMonth = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
+  const currentMonth = throughMonth;
 
   // AIS estimate months: only the current month is treated as a partial estimate
   // (with en-route vessels). Past months between the last government month and

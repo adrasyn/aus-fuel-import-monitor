@@ -22,6 +22,7 @@ export default function DashboardGrid({ vessels, snapshotTimestamp }: DashboardG
         <div className="aspect-square md:w-[520px] md:h-[520px] md:aspect-auto">
           <VesselMap
             vessels={vessels}
+            snapshotTimestamp={snapshotTimestamp}
             selectedImo={selectedImo}
             onSelectVessel={setSelectedImo}
           />

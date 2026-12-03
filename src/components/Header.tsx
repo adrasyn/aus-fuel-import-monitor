@@ -40,12 +40,10 @@ export default function Header({ snapshot, totalLitres, vesselCount }: HeaderPro
           </p>
         </div>
         <div className="text-[10px] text-label-light whitespace-nowrap text-right hidden sm:block leading-snug">
-          <p>Updated daily at 6am AEST</p>
           <p>Last updated {timestamp}</p>
         </div>
       </div>
       <div className="text-[10px] text-label-light mt-1 sm:hidden leading-snug">
-        <p>Updated daily at 6am AEST</p>
         <p>Last updated {timestamp}</p>
       </div>
     </header>

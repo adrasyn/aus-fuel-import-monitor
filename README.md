@@ -1,6 +1,6 @@
 # Australian Fuel Import Monitor
 
-Tracks oil and liquid fuel tankers en route to Australia. Updated nightly from AIS vessel tracking data and Australian Government petroleum statistics.
+Archived monitor of oil and liquid fuel tankers en route to Australia. The last published data is retained. Live collection was switched off on 4 December 2026 because AISStream is winding down.
 
 ## Setup
 
@@ -19,7 +19,7 @@ pip install -r pipeline/requirements.txt
 npm run dev
 ```
 
-### Run data pipeline
+### Historical pipeline (not scheduled)
 ```bash
 export AISSTREAM_API_KEY=your_key_here
 python -m pipeline.orchestrator
@@ -27,10 +27,7 @@ python -m pipeline.orchestrator
 
 ## Deployment
 
-Deployed automatically via GitHub Actions to GitHub Pages. Runs nightly at 02:00 AEST.
-
-### Required secrets
-- `AISSTREAM_API_KEY` — Get a free key at [aisstream.io](https://aisstream.io)
+The static site still deploys to GitHub Pages. The separate Nightly Data Update workflow is disabled; deploys do not collect or change data.
 
 ### Custom domain
 1. Add your domain in GitHub repo Settings → Pages → Custom domain

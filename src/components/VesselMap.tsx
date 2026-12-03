@@ -5,11 +5,12 @@ import type { Vessel } from "@/lib/types";
 
 interface VesselMapProps {
   vessels: Vessel[];
+  snapshotTimestamp: string;
   selectedImo: string | null;
   onSelectVessel: (imo: string | null) => void;
 }
 
-export default function VesselMap({ vessels, selectedImo, onSelectVessel }: VesselMapProps) {
+export default function VesselMap({ vessels, snapshotTimestamp, selectedImo, onSelectVessel }: VesselMapProps) {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [MapComponents, setMapComponents] = useState<{ rl: any; L: any } | null>(null);
 
@@ -35,6 +36,7 @@ export default function VesselMap({ vessels, selectedImo, onSelectVessel }: Vess
 
   const { MapContainer, TileLayer, CircleMarker, Popup } = MapComponents.rl;
   const center: [number, number] = [-20, 130];
+  const snapshotMs = Date.parse(snapshotTimestamp);
 
   return (
     <MapContainer
@@ -53,8 +55,8 @@ export default function VesselMap({ vessels, selectedImo, onSelectVessel }: Vess
         const color = vessel.ship_type === "crude" ? "#dc2626" : "#1e40af";
         const radius = isSelected ? 8 : 5;
 
-        const lastSeenMs = vessel.last_position_update
-          ? Date.now() - new Date(vessel.last_position_update).getTime()
+        const lastSeenMs = vessel.last_position_update && Number.isFinite(snapshotMs)
+          ? snapshotMs - Date.parse(vessel.last_position_update)
           : 0;
         const staleHours = lastSeenMs / 3_600_000;
         const isStale = staleHours > 24;
