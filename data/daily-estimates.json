@@ -551,27 +551,27 @@
       "captured_at": "2026-08-23T08:15:15.012786+00:00"
     },
     "2026-08-24": {
-      "en_route_crude_litres": 309823200,
+      "en_route_crude_litres": 267024800,
       "en_route_product_litres": 465458154,
       "captured_at": "2026-08-24T08:33:19.390849+00:00"
     },
     "2026-08-25": {
-      "en_route_crude_litres": 406584800,
+      "en_route_crude_litres": 363786400,
       "en_route_product_litres": 503358919,
       "captured_at": "2026-08-25T08:26:50.600664+00:00"
     },
     "2026-08-26": {
-      "en_route_crude_litres": 309823200,
+      "en_route_crude_litres": 267024800,
       "en_route_product_litres": 385482462,
       "captured_at": "2026-08-26T08:27:47.439935+00:00"
     },
     "2026-08-27": {
-      "en_route_crude_litres": 298658400,
+      "en_route_crude_litres": 255860000,
       "en_route_product_litres": 379826099,
       "captured_at": "2026-08-26T22:52:35.321726+00:00"
     },
     "2026-08-28": {
-      "en_route_crude_litres": 347805412,
+      "en_route_crude_litres": 305007012,
       "en_route_product_litres": 281362714,
       "captured_at": "2026-08-28T04:05:51.224940+00:00"
     },
@@ -591,57 +591,57 @@
       "captured_at": "2026-08-30T22:30:05.586848+00:00"
     },
     "2026-09-01": {
-      "en_route_crude_litres": 350268236,
+      "en_route_crude_litres": 307469836,
       "en_route_product_litres": 645300374,
       "captured_at": "2026-09-01T12:50:00.214079+00:00"
     },
     "2026-09-02": {
-      "en_route_crude_litres": 428421836,
+      "en_route_crude_litres": 385623436,
       "en_route_product_litres": 729583889,
       "captured_at": "2026-09-02T12:20:03.227289+00:00"
     },
     "2026-09-03": {
-      "en_route_crude_litres": 573564236,
+      "en_route_crude_litres": 493549836,
       "en_route_product_litres": 848375488,
       "captured_at": "2026-09-03T12:18:04.985576+00:00"
     },
     "2026-09-04": {
-      "en_route_crude_litres": 527044236,
+      "en_route_crude_litres": 447029836,
       "en_route_product_litres": 988476420,
       "captured_at": "2026-09-04T12:18:29.884826+00:00"
     },
     "2026-09-05": {
-      "en_route_crude_litres": 477897224,
+      "en_route_crude_litres": 440681224,
       "en_route_product_litres": 959692952,
       "captured_at": "2026-09-05T11:25:58.008356+00:00"
     },
     "2026-09-06": {
-      "en_route_crude_litres": 423879295,
+      "en_route_crude_litres": 386663295,
       "en_route_product_litres": 940125176,
       "captured_at": "2026-09-06T11:47:15.541274+00:00"
     },
     "2026-09-07": {
-      "en_route_crude_litres": 518780095,
+      "en_route_crude_litres": 481564095,
       "en_route_product_litres": 850511199,
       "captured_at": "2026-09-07T13:44:13.664172+00:00"
     },
     "2026-09-08": {
-      "en_route_crude_litres": 547075200,
+      "en_route_crude_litres": 509859200,
       "en_route_product_litres": 711430630,
       "captured_at": "2026-09-08T12:19:59.180049+00:00"
     },
     "2026-09-09": {
-      "en_route_crude_litres": 699332424,
+      "en_route_crude_litres": 662116424,
       "en_route_product_litres": 701931123,
       "captured_at": "2026-09-09T12:31:32.757409+00:00"
     },
     "2026-09-10": {
-      "en_route_crude_litres": 669614353,
+      "en_route_crude_litres": 632398353,
       "en_route_product_litres": 671985669,
       "captured_at": "2026-09-10T12:25:16.048881+00:00"
     },
     "2026-09-11": {
-      "en_route_crude_litres": 621233553,
+      "en_route_crude_litres": 584017553,
       "en_route_product_litres": 658542350,
       "captured_at": "2026-09-11T12:23:44.413271+00:00"
     },
@@ -651,32 +651,32 @@
       "captured_at": "2026-09-12T11:45:11.395102+00:00"
     },
     "2026-09-13": {
-      "en_route_crude_litres": 736603153,
+      "en_route_crude_litres": 693804753,
       "en_route_product_litres": 588724224,
       "captured_at": "2026-09-13T12:53:11.778364+00:00"
     },
     "2026-09-14": {
-      "en_route_crude_litres": 595182353,
+      "en_route_crude_litres": 552383953,
       "en_route_product_litres": 588724224,
       "captured_at": "2026-09-13T22:13:19.631569+00:00"
     },
     "2026-09-15": {
-      "en_route_crude_litres": 582156753,
+      "en_route_crude_litres": 500281553,
       "en_route_product_litres": 584563144,
       "captured_at": "2026-09-15T12:56:06.926151+00:00"
     },
     "2026-09-16": {
-      "en_route_crude_litres": 567270353,
+      "en_route_crude_litres": 485395153,
       "en_route_product_litres": 565338333,
       "captured_at": "2026-09-16T12:53:16.362719+00:00"
     },
     "2026-09-17": {
-      "en_route_crude_litres": 619372753,
+      "en_route_crude_litres": 537497553,
       "en_route_product_litres": 601018071,
       "captured_at": "2026-09-17T12:49:54.077507+00:00"
     },
     "2026-09-18": {
-      "en_route_crude_litres": 725438353,
+      "en_route_crude_litres": 643563153,
       "en_route_product_litres": 867562192,
       "captured_at": "2026-09-18T12:24:35.963673+00:00"
     },
@@ -711,97 +711,97 @@
       "captured_at": "2026-09-24T12:57:12.466835+00:00"
     },
     "2026-09-25": {
-      "en_route_crude_litres": 502416000,
+      "en_route_crude_litres": 459617600,
       "en_route_product_litres": 845645989,
       "captured_at": "2026-09-25T13:03:49.823748+00:00"
     },
     "2026-09-26": {
-      "en_route_crude_litres": 500555200,
+      "en_route_crude_litres": 457756800,
       "en_route_product_litres": 803073391,
       "captured_at": "2026-09-26T12:31:30.494770+00:00"
     },
     "2026-09-27": {
-      "en_route_crude_litres": 535910400,
+      "en_route_crude_litres": 493112000,
       "en_route_product_litres": 831201643,
       "captured_at": "2026-09-27T13:21:47.762978+00:00"
     },
     "2026-09-28": {
-      "en_route_crude_litres": 535910400,
+      "en_route_crude_litres": 493112000,
       "en_route_product_litres": 813933951,
       "captured_at": "2026-09-27T22:52:09.652342+00:00"
     },
     "2026-09-29": {
-      "en_route_crude_litres": 545214400,
+      "en_route_crude_litres": 502416000,
       "en_route_product_litres": 640808842,
       "captured_at": "2026-09-29T00:15:23.677785+00:00"
     },
     "2026-09-30": {
-      "en_route_crude_litres": 567489271,
+      "en_route_crude_litres": 524690871,
       "en_route_product_litres": 657356478,
       "captured_at": "2026-09-29T23:32:13.082210+00:00"
     },
     "2026-10-01": {
-      "en_route_crude_litres": 695282447,
+      "en_route_crude_litres": 609685647,
       "en_route_product_litres": 730239106,
       "captured_at": "2026-09-30T23:33:09.818017+00:00"
     },
     "2026-10-02": {
-      "en_route_crude_litres": 499898447,
+      "en_route_crude_litres": 457100047,
       "en_route_product_litres": 705256591,
       "captured_at": "2026-10-01T23:45:50.701760+00:00"
     },
     "2026-10-03": {
-      "en_route_crude_litres": 455239247,
+      "en_route_crude_litres": 412440847,
       "en_route_product_litres": 547255500,
       "captured_at": "2026-10-03T12:47:43.090064+00:00"
     },
     "2026-10-04": {
-      "en_route_crude_litres": 649200282,
+      "en_route_crude_litres": 606401882,
       "en_route_product_litres": 569398074,
       "captured_at": "2026-10-03T22:44:40.358423+00:00"
     },
     "2026-10-05": {
-      "en_route_crude_litres": 697581082,
+      "en_route_crude_litres": 654782682,
       "en_route_product_litres": 629285570,
       "captured_at": "2026-10-04T22:52:37.912938+00:00"
     },
     "2026-10-06": {
-      "en_route_crude_litres": 617402494,
+      "en_route_crude_litres": 537388094,
       "en_route_product_litres": 736910045,
       "captured_at": "2026-10-06T01:11:51.146937+00:00"
     },
     "2026-10-07": {
-      "en_route_crude_litres": 660200894,
+      "en_route_crude_litres": 537388094,
       "en_route_product_litres": 761328813,
       "captured_at": "2026-10-06T23:38:58.890729+00:00"
     },
     "2026-10-08": {
-      "en_route_crude_litres": 585768894,
+      "en_route_crude_litres": 462956094,
       "en_route_product_litres": 765099723,
       "captured_at": "2026-10-08T00:03:29.307596+00:00"
     },
     "2026-10-09": {
-      "en_route_crude_litres": 632288894,
+      "en_route_crude_litres": 509476094,
       "en_route_product_litres": 666854743,
       "captured_at": "2026-10-09T00:11:40.356593+00:00"
     },
     "2026-10-10": {
-      "en_route_crude_litres": 662061694,
+      "en_route_crude_litres": 582047294,
       "en_route_product_litres": 685576867,
       "captured_at": "2026-10-09T23:52:38.124870+00:00"
     },
     "2026-10-11": {
-      "en_route_crude_litres": 628129459,
+      "en_route_crude_litres": 548115059,
       "en_route_product_litres": 749791424,
       "captured_at": "2026-10-10T23:19:44.150612+00:00"
     },
     "2026-10-12": {
-      "en_route_crude_litres": 847703859,
+      "en_route_crude_litres": 767689459,
       "en_route_product_litres": 914025604,
       "captured_at": "2026-10-11T23:29:55.666527+00:00"
     },
     "2026-10-13": {
-      "en_route_crude_litres": 798939953,
+      "en_route_crude_litres": 718925553,
       "en_route_product_litres": 740939271,
       "captured_at": "2026-10-13T01:53:11.296663+00:00"
     },
@@ -906,37 +906,37 @@
       "captured_at": "2026-11-01T23:24:58.704836+00:00"
     },
     "2026-11-03": {
-      "en_route_crude_litres": 395474729,
+      "en_route_crude_litres": 352676329,
       "en_route_product_litres": 653803972,
       "captured_at": "2026-11-03T02:03:51.753498+00:00"
     },
     "2026-11-04": {
-      "en_route_crude_litres": 495136988,
+      "en_route_crude_litres": 452338588,
       "en_route_product_litres": 638774936,
       "captured_at": "2026-11-04T00:27:30.348244+00:00"
     },
     "2026-11-05": {
-      "en_route_crude_litres": 513690259,
+      "en_route_crude_litres": 470891859,
       "en_route_product_litres": 621116503,
       "captured_at": "2026-11-05T00:46:40.838583+00:00"
     },
     "2026-11-06": {
-      "en_route_crude_litres": 415067859,
+      "en_route_crude_litres": 372269459,
       "en_route_product_litres": 740365958,
       "captured_at": "2026-11-06T00:52:29.083956+00:00"
     },
     "2026-11-07": {
-      "en_route_crude_litres": 415067859,
+      "en_route_crude_litres": 372269459,
       "en_route_product_litres": 931066461,
       "captured_at": "2026-11-06T23:59:08.604597+00:00"
     },
     "2026-11-08": {
-      "en_route_crude_litres": 472752659,
+      "en_route_crude_litres": 429954259,
       "en_route_product_litres": 782153661,
       "captured_at": "2026-11-07T23:29:44.205213+00:00"
     },
     "2026-11-09": {
-      "en_route_crude_litres": 437397459,
+      "en_route_crude_litres": 394599059,
       "en_route_product_litres": 765817036,
       "captured_at": "2026-11-08T23:28:50.068463+00:00"
     },
@@ -946,22 +946,22 @@
       "captured_at": "2026-11-10T02:35:33.592730+00:00"
     },
     "2026-11-11": {
-      "en_route_crude_litres": 273482871,
+      "en_route_crude_litres": 230684471,
       "en_route_product_litres": 574932252,
       "captured_at": "2026-11-11T00:27:46.467253+00:00"
     },
     "2026-11-12": {
-      "en_route_crude_litres": 370244471,
+      "en_route_crude_litres": 327446071,
       "en_route_product_litres": 379086136,
       "captured_at": "2026-11-12T01:49:55.321209+00:00"
     },
     "2026-11-13": {
-      "en_route_crude_litres": 336750071,
+      "en_route_crude_litres": 293951671,
       "en_route_product_litres": 507813483,
       "captured_at": "2026-11-13T00:56:50.980878+00:00"
     },
     "2026-11-14": {
-      "en_route_crude_litres": 379548471,
+      "en_route_crude_litres": 336750071,
       "en_route_product_litres": 669962573,
       "captured_at": "2026-11-14T00:45:27.101328+00:00"
     },
@@ -1001,22 +1001,22 @@
       "captured_at": "2026-11-22T00:08:57.368628+00:00"
     },
     "2026-11-24": {
-      "en_route_crude_litres": 106120329,
+      "en_route_crude_litres": 63321929,
       "en_route_product_litres": 533182290,
       "captured_at": "2026-11-24T04:39:25.363037+00:00"
     },
     "2026-11-27": {
-      "en_route_crude_litres": 195438729,
+      "en_route_crude_litres": 152640329,
       "en_route_product_litres": 498634960,
       "captured_at": "2026-11-26T17:56:09.432393+00:00"
     },
     "2026-11-28": {
-      "en_route_crude_litres": 106120329,
+      "en_route_crude_litres": 63321929,
       "en_route_product_litres": 623369580,
       "captured_at": "2026-11-28T02:31:26.265500+00:00"
     },
     "2026-12-01": {
-      "en_route_crude_litres": 243819529,
+      "en_route_crude_litres": 201021129,
       "en_route_product_litres": 496868177,
       "captured_at": "2026-11-30T20:34:39.318073+00:00"
     }

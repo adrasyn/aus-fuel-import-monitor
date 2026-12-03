@@ -11,6 +11,7 @@ reappear live). So we recover only the unambiguous inner-band cases.
 from datetime import datetime
 
 from pipeline.arrivals import haversine_km, INNER_KM
+from pipeline.classification import is_lng_carrier, load_overrides
 
 # A backfilled probable within this many days of a CONFIRMED arrival for the
 # same vessel is treated as the same voyage (the dark fix was just nearest a
@@ -52,9 +53,12 @@ def backfill_probable_arrivals(lost_vessels: dict, arrivals_data: dict, ports: l
     arrivals = arrivals_data.setdefault("arrivals", [])
     existing_keys = {(a["imo"], a["port"]) for a in arrivals if a.get("status") == "probable"}
 
+    overrides = load_overrides()
     added = 0
     for event in lost_vessels.get("events", []):
-        if event.get("recovered_as"):
+        if event.get("recovered_as") or event.get("reason") == "lng_excluded":
+            continue
+        if is_lng_carrier(event.get("name"), event.get("imo"), overrides):
             continue
         if event.get("is_ballast"):
             continue

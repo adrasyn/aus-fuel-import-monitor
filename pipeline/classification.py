@@ -5,10 +5,9 @@ the protocol has no crude-vs-product distinction. Operators also routinely
 broadcast generic code 80 regardless of actual cargo. So we can't trust the
 AIS code and instead layer heuristics:
 
-  1. LNG name-pattern filter — excludes methane / LNG / gas carriers entirely
+  1. LNG exclusion by verified IMO override or LNG name pattern
      (project scope is "all liquid fuels excluding LNG").
-  2. Optional per-IMO override file at data/vessel-overrides.json, keyed by
-     IMO, values "crude" / "product" / "lng". Absent by default.
+  2. Optional crude/product override in data/vessel-overrides.json, keyed by IMO.
   3. Operator-prefix hints on the vessel name for a small set of globally
      recognisable fleets (HAFNIA, STI, TORM, etc.).
   4. Size-class fallback — Handysize / MR / LR2 default to product, Aframax
@@ -56,11 +55,13 @@ _CLASS_DEFAULT: dict[str, str] = {
 }
 
 
-def is_lng_carrier(name: str | None) -> bool:
-    """True if the vessel name matches an LNG / gas-carrier pattern."""
-    if not name:
-        return False
-    return any(p.search(name) for p in _LNG_NAME_PATTERNS)
+def is_lng_carrier(
+    name: str | None, imo: str | None = None, overrides: dict[str, str] | None = None
+) -> bool:
+    """Exclude verified LNG IMOs, even when the vessel name gives no clue."""
+    if overrides and imo and overrides.get(str(imo)) == "lng":
+        return True
+    return bool(name and any(p.search(name) for p in _LNG_NAME_PATTERNS))
 
 
 def load_overrides(path: str = "data/vessel-overrides.json") -> dict[str, str]:

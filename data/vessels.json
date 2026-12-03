@@ -5286,20 +5286,6 @@
     "departed_au_since_arrival": false,
     "in_transit": null
   },
-  "9694749": {
-    "name": "CESI TIANJIN",
-    "vessel_class": "Suezmax",
-    "dwt": 160000,
-    "length": 290,
-    "beam": 45,
-    "ship_type": "crude",
-    "first_seen": "2026-08-23T20:56:01.900777+00:00",
-    "last_seen": "2026-11-06T01:22:29.863521+00:00",
-    "arrival_count": 0,
-    "departed_au_since_arrival": true,
-    "in_transit": null,
-    "probable_arrival": null
-  },
   "1033937": {
     "name": "EXPEDITION",
     "vessel_class": "Suezmax",
@@ -5514,20 +5500,6 @@
     "departed_au_since_arrival": false,
     "in_transit": null
   },
-  "9672844": {
-    "name": "CESI BEIHAI",
-    "vessel_class": "Suezmax",
-    "dwt": 160000,
-    "length": 289,
-    "beam": 45,
-    "ship_type": "crude",
-    "first_seen": "2026-09-01T00:09:34.314679+00:00",
-    "last_seen": "2026-11-10T16:22:46.260195+00:00",
-    "arrival_count": 0,
-    "departed_au_since_arrival": true,
-    "in_transit": null,
-    "probable_arrival": null
-  },
   "9903774": {
     "name": "FOREVER CORDIALITY",
     "vessel_class": "MR",
@@ -5584,20 +5556,6 @@
     "ship_type": "crude",
     "first_seen": "2026-09-01T22:57:21.547560+00:00",
     "last_seen": "2026-11-07T14:57:30.994532+00:00",
-    "arrival_count": 0,
-    "departed_au_since_arrival": true,
-    "in_transit": null,
-    "probable_arrival": null
-  },
-  "9672820": {
-    "name": "CESI GLADSTONE",
-    "vessel_class": "Suezmax",
-    "dwt": 160000,
-    "length": 290,
-    "beam": 45,
-    "ship_type": "crude",
-    "first_seen": "2026-09-02T22:56:41.871222+00:00",
-    "last_seen": "2026-10-09T15:14:33.837107+00:00",
     "arrival_count": 0,
     "departed_au_since_arrival": true,
     "in_transit": null,
@@ -5997,20 +5955,6 @@
     "arrival_count": 2,
     "departed_au_since_arrival": false,
     "in_transit": null
-  },
-  "9672832": {
-    "name": "CESI QINGDAO",
-    "vessel_class": "Suezmax",
-    "dwt": 160000,
-    "length": 290,
-    "beam": 46,
-    "ship_type": "crude",
-    "first_seen": "2026-09-13T13:23:22.195161+00:00",
-    "last_seen": "2026-09-14T23:30:14.296665+00:00",
-    "arrival_count": 0,
-    "departed_au_since_arrival": true,
-    "in_transit": null,
-    "probable_arrival": null
   },
   "9714056": {
     "name": "HAFNIA AMBER",
@@ -7891,39 +7835,6 @@
     "departed_au_since_arrival": false,
     "in_transit": null
   },
-  "9645970": {
-    "name": "ARCTIC AURORA",
-    "vessel_class": "Suezmax",
-    "dwt": 160000,
-    "length": 288,
-    "beam": 44,
-    "ship_type": "crude",
-    "first_seen": "2026-11-24T05:09:26.141230+00:00",
-    "last_seen": "2026-11-24T05:09:26.141230+00:00",
-    "arrival_count": 0,
-    "departed_au_since_arrival": true,
-    "in_transit": {
-      "mmsi": "229767000",
-      "lat": -23.78354,
-      "lon": 151.20137,
-      "speed": 0,
-      "course": 39.7,
-      "draught": 9.3,
-      "destination": "AUGLT",
-      "destination_parsed": "Gladstone",
-      "region": "AU_APPROACH",
-      "cargo_litres": 42798400,
-      "cargo_tonnes": 36800,
-      "load_factor": 0.23,
-      "is_ballast": false,
-      "draught_missing": false,
-      "last_position_update": "2026-11-24T05:09:26.141230+00:00"
-    },
-    "probable_arrival": {
-      "port": "Gladstone",
-      "since": "2026-11-30T20:34:39.318073+00:00"
-    }
-  },
   "9814404": {
     "name": "KANG HUA WAN",
     "vessel_class": "Handysize",
@@ -8080,35 +7991,6 @@
       "is_ballast": false,
       "draught_missing": false,
       "last_position_update": "2026-11-28T03:01:27.103625+00:00"
-    }
-  },
-  "9672818": {
-    "name": "CESI LIANYUNGANG",
-    "vessel_class": "Suezmax",
-    "dwt": 160000,
-    "length": 290,
-    "beam": 45,
-    "ship_type": "crude",
-    "first_seen": "2026-11-30T21:04:40.020645+00:00",
-    "last_seen": "2026-11-30T21:04:40.020645+00:00",
-    "arrival_count": 0,
-    "departed_au_since_arrival": true,
-    "in_transit": {
-      "mmsi": "477151600",
-      "lat": -23.80285,
-      "lon": 151.22021,
-      "speed": 7.1,
-      "course": 301.9,
-      "draught": 9.3,
-      "destination": "AUGLT",
-      "destination_parsed": "Gladstone",
-      "region": "AU_APPROACH",
-      "cargo_litres": 42798400,
-      "cargo_tonnes": 36800,
-      "load_factor": 0.23,
-      "is_ballast": false,
-      "draught_missing": false,
-      "last_position_update": "2026-11-30T21:04:40.020645+00:00"
     }
   },
   "9384007": {

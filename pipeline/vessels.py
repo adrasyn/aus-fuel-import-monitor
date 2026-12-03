@@ -171,7 +171,7 @@ def revalidate_in_transit(db: dict, lost_log: list | None = None) -> int:
         in_transit = record.get("in_transit")
         if not in_transit:
             continue
-        if is_lng_carrier(record.get("name")):
+        if is_lng_carrier(record.get("name"), imo, overrides):
             _record_lost(record, imo, "lng_excluded", now, lost_log)
             record["in_transit"] = None
             cleared += 1

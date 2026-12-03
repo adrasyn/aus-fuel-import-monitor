@@ -167,3 +167,10 @@ def test_load_overrides_normalises_values_to_lowercase(tmp_path):
     path = tmp_path / "vessel-overrides.json"
     path.write_text(json.dumps({"1234567": "Crude", "7654321": "PRODUCT"}))
     assert load_overrides(str(path)) == {"1234567": "crude", "7654321": "product"}
+
+
+def test_verified_lng_imo_is_excluded_without_lng_name():
+    overrides = {"9672818": "lng", "1234567": "crude"}
+    assert is_lng_carrier("CESI LIANYUNGANG", "9672818", overrides)
+    assert is_lng_carrier(None, "9672818", overrides)
+    assert not is_lng_carrier("CESI LIANYUNGANG", "1234567", overrides)

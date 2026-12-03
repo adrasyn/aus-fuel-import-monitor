@@ -5190,19 +5190,6 @@
       "status": "probable"
     },
     {
-      "imo": "9694749",
-      "name": "CESI TIANJIN",
-      "port": "Gladstone",
-      "timestamp": "2026-08-24T09:03:20.136791+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 36800,
-      "cargo_litres": 42798400,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
-    },
-    {
       "imo": "9941685",
       "name": "HAFNIA LANGUEDOC",
       "port": "Sydney / Botany",
@@ -5469,19 +5456,6 @@
       "vessel_class": "MR",
       "cargo_tonnes": 30154,
       "cargo_litres": 36787692,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
-    },
-    {
-      "imo": "9672844",
-      "name": "CESI BEIHAI",
-      "port": "Gladstone",
-      "timestamp": "2026-09-01T00:09:34.314679+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 36800,
-      "cargo_litres": 42798400,
       "draught_missing": false,
       "coastal": false,
       "status": "probable"
@@ -5850,19 +5824,6 @@
       "status": "probable"
     },
     {
-      "imo": "9672820",
-      "name": "CESI GLADSTONE",
-      "port": "Gladstone",
-      "timestamp": "2026-09-07T23:07:10.151780+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 32000,
-      "cargo_litres": 37216000,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
-    },
-    {
       "imo": "9435612",
       "name": "JING YU ZUO",
       "port": "Melbourne",
@@ -6195,19 +6156,6 @@
       "cargo_litres": 48800000,
       "draught_missing": false,
       "coastal": false
-    },
-    {
-      "imo": "9672832",
-      "name": "CESI QINGDAO",
-      "port": "Gladstone",
-      "timestamp": "2026-09-14T23:30:14.296665+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 70400,
-      "cargo_litres": 81875200,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
     },
     {
       "imo": "9939565",
@@ -6855,19 +6803,6 @@
       "coastal": false
     },
     {
-      "imo": "9694749",
-      "name": "CESI TIANJIN",
-      "port": "Gladstone",
-      "timestamp": "2026-09-27T23:22:10.361887+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 36800,
-      "cargo_litres": 42798400,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
-    },
-    {
       "imo": "9682394",
       "name": "TORM DULCE",
       "port": "Kwinana",
@@ -7219,19 +7154,6 @@
       "coastal": false
     },
     {
-      "imo": "9672844",
-      "name": "CESI BEIHAI",
-      "port": "Gladstone",
-      "timestamp": "2026-10-05T17:00:12.277081+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 68800,
-      "cargo_litres": 80014400,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
-    },
-    {
       "imo": "9904170",
       "name": "SANTANDER KNUTSEN",
       "port": "Gladstone",
@@ -7380,19 +7302,6 @@
       "cargo_litres": 3770909,
       "draught_missing": false,
       "coastal": true
-    },
-    {
-      "imo": "9672820",
-      "name": "CESI GLADSTONE",
-      "port": "Gladstone",
-      "timestamp": "2026-10-09T15:14:33.837107+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 68800,
-      "cargo_litres": 80014400,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
     },
     {
       "imo": "9757254",
@@ -8746,19 +8655,6 @@
       "status": "probable"
     },
     {
-      "imo": "9694749",
-      "name": "CESI TIANJIN",
-      "port": "Gladstone",
-      "timestamp": "2026-11-06T01:22:29.863521+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 36800,
-      "cargo_litres": 42798400,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
-    },
-    {
       "imo": "1069649",
       "name": "AENEAS GAS",
       "port": "Kwinana",
@@ -8955,19 +8851,6 @@
       "cargo_litres": 24775385,
       "draught_missing": false,
       "coastal": true
-    },
-    {
-      "imo": "9672844",
-      "name": "CESI BEIHAI",
-      "port": "Gladstone",
-      "timestamp": "2026-11-10T16:22:46.260195+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 36800,
-      "cargo_litres": 42798400,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
     },
     {
       "imo": "9157636",
@@ -9549,19 +9432,6 @@
       "vessel_class": "Handysize",
       "cargo_tonnes": 7418,
       "cargo_litres": 9050182,
-      "draught_missing": false,
-      "coastal": false,
-      "status": "probable"
-    },
-    {
-      "imo": "9645970",
-      "name": "ARCTIC AURORA",
-      "port": "Gladstone",
-      "timestamp": "2026-11-24T05:09:26.141230+00:00",
-      "ship_type": "crude",
-      "vessel_class": "Suezmax",
-      "cargo_tonnes": 36800,
-      "cargo_litres": 42798400,
       "draught_missing": false,
       "coastal": false,
       "status": "probable"

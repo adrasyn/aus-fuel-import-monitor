@@ -193,8 +193,8 @@ async def collect_vessels(api_key: str, duration_seconds: int = 1800) -> dict:
             continue
 
         # LNG carriers: excluded by project scope (AIS can't distinguish them
-        # from other tankers by type code, so we filter by vessel name).
-        if is_lng_carrier(vessel.get("name", "")):
+        # from other tankers by type code).
+        if is_lng_carrier(vessel.get("name"), vessel.get("imo"), overrides):
             continue
 
         # Classify hull size, then resolve crude vs product via name + size

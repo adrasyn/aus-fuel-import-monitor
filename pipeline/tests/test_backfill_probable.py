@@ -72,3 +72,14 @@ def test_backfill_keeps_event_when_confirmed_is_far_in_time():
     ]}
     added = backfill_probable_arrivals(lost, arrivals, PORTS)
     assert added == 1
+
+
+def test_backfill_does_not_restore_verified_lng(monkeypatch):
+    monkeypatch.setattr("pipeline.backfill_probable.load_overrides", lambda: {"9672818": "lng"})
+    lost = {"events": [
+        _event("9672818", -38.13, 144.36),
+        _event("9000001", -38.13, 144.36, reason="lng_excluded"),
+    ]}
+    arrivals = {"arrivals": []}
+    assert backfill_probable_arrivals(lost, arrivals, PORTS) == 0
+    assert arrivals["arrivals"] == []
